@@ -77,3 +77,7 @@ Prices, product defaults and legal deadlines in this guide were checked on 17 De
 Erik Waldenmaier designs, builds and runs AI automation for knowledge work: agents with human approval steps, document checks with source citations, and the evaluation setups that keep them honest. Before that he was an investment manager in venture capital, where he rebuilt his own due-diligence work around AI and helped colleagues adopt it. Coding agents write the code in his projects to his specifications; requirements, architecture, data flows, testing and operations are his. The "From practice" notes in this guide come from systems he runs daily. A public demo of one of them, a first-pass check of startup pitch decks against public registers, is at [scan.dd-assistant.de/demo](https://scan.dd-assistant.de/demo).
 
 Corrections and suggestions are welcome as GitHub issues.
+
+## License
+
+© 2026 Erik Waldenmaier. This guide is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt it, including commercially, as long as you credit Erik Waldenmaier, link to this repository and the license, and indicate changes. Quoted third-party material stays with its owners.
